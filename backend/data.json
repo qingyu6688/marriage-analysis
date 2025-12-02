@@ -1,0 +1,274 @@
+[
+  {
+    "province": "新疆",
+    "year": 2025,
+    "male_willingness": 86.6,
+    "female_willingness": 72.4,
+    "overall_willingness": 79.5,
+    "marriage_rate_ref": 8.28
+  },
+  {
+    "province": "西藏",
+    "year": 2025,
+    "male_willingness": 85.1,
+    "female_willingness": 72.2,
+    "overall_willingness": 78.7,
+    "marriage_rate_ref": 8.04
+  },
+  {
+    "province": "青海",
+    "year": 2025,
+    "male_willingness": 83.6,
+    "female_willingness": 69.2,
+    "overall_willingness": 76.4,
+    "marriage_rate_ref": 7.99
+  },
+  {
+    "province": "云南",
+    "year": 2025,
+    "male_willingness": 77.5,
+    "female_willingness": 63.5,
+    "overall_willingness": 70.5,
+    "marriage_rate_ref": 7.29
+  },
+  {
+    "province": "重庆",
+    "year": 2025,
+    "male_willingness": 74.5,
+    "female_willingness": 64.6,
+    "overall_willingness": 69.5,
+    "marriage_rate_ref": 7.15
+  },
+  {
+    "province": "贵州",
+    "year": 2025,
+    "male_willingness": 75.5,
+    "female_willingness": 63.4,
+    "overall_willingness": 69.5,
+    "marriage_rate_ref": 7.31
+  },
+  {
+    "province": "陕西",
+    "year": 2025,
+    "male_willingness": 74.6,
+    "female_willingness": 62.3,
+    "overall_willingness": 68.4,
+    "marriage_rate_ref": 7.12
+  },
+  {
+    "province": "广西",
+    "year": 2025,
+    "male_willingness": 75.6,
+    "female_willingness": 60.5,
+    "overall_willingness": 68.0,
+    "marriage_rate_ref": 7.07
+  },
+  {
+    "province": "宁夏",
+    "year": 2025,
+    "male_willingness": 72.3,
+    "female_willingness": 62.6,
+    "overall_willingness": 67.5,
+    "marriage_rate_ref": 6.91
+  },
+  {
+    "province": "甘肃",
+    "year": 2025,
+    "male_willingness": 68.8,
+    "female_willingness": 59.7,
+    "overall_willingness": 64.2,
+    "marriage_rate_ref": 6.63
+  },
+  {
+    "province": "河南",
+    "year": 2025,
+    "male_willingness": 66.3,
+    "female_willingness": 56.9,
+    "overall_willingness": 61.6,
+    "marriage_rate_ref": 6.37
+  },
+  {
+    "province": "广东",
+    "year": 2025,
+    "male_willingness": 65.7,
+    "female_willingness": 50.2,
+    "overall_willingness": 58.0,
+    "marriage_rate_ref": 6.18
+  },
+  {
+    "province": "四川",
+    "year": 2025,
+    "male_willingness": 64.5,
+    "female_willingness": 51.2,
+    "overall_willingness": 57.8,
+    "marriage_rate_ref": 6.21
+  },
+  {
+    "province": "安徽",
+    "year": 2025,
+    "male_willingness": 61.6,
+    "female_willingness": 47.6,
+    "overall_willingness": 54.6,
+    "marriage_rate_ref": 5.66
+  },
+  {
+    "province": "江西",
+    "year": 2025,
+    "male_willingness": 62.2,
+    "female_willingness": 46.6,
+    "overall_willingness": 54.4,
+    "marriage_rate_ref": 5.74
+  },
+  {
+    "province": "山东",
+    "year": 2025,
+    "male_willingness": 59.5,
+    "female_willingness": 48.1,
+    "overall_willingness": 53.8,
+    "marriage_rate_ref": 5.45
+  },
+  {
+    "province": "湖南",
+    "year": 2025,
+    "male_willingness": 59.5,
+    "female_willingness": 48.1,
+    "overall_willingness": 53.8,
+    "marriage_rate_ref": 5.6
+  },
+  {
+    "province": "湖北",
+    "year": 2025,
+    "male_willingness": 61.3,
+    "female_willingness": 45.7,
+    "overall_willingness": 53.5,
+    "marriage_rate_ref": 5.74
+  },
+  {
+    "province": "江苏",
+    "year": 2025,
+    "male_willingness": 54.9,
+    "female_willingness": 44.1,
+    "overall_willingness": 49.5,
+    "marriage_rate_ref": 5.06
+  },
+  {
+    "province": "香港",
+    "year": 2025,
+    "male_willingness": 54.2,
+    "female_willingness": 43.9,
+    "overall_willingness": 49.0,
+    "marriage_rate_ref": 4.97
+  },
+  {
+    "province": "台湾",
+    "year": 2025,
+    "male_willingness": 53.6,
+    "female_willingness": 43.9,
+    "overall_willingness": 48.8,
+    "marriage_rate_ref": 4.96
+  },
+  {
+    "province": "澳门",
+    "year": 2025,
+    "male_willingness": 52.2,
+    "female_willingness": 42.2,
+    "overall_willingness": 47.2,
+    "marriage_rate_ref": 4.9
+  },
+  {
+    "province": "内蒙古",
+    "year": 2025,
+    "male_willingness": 51.6,
+    "female_willingness": 41.4,
+    "overall_willingness": 46.5,
+    "marriage_rate_ref": 4.74
+  },
+  {
+    "province": "河北",
+    "year": 2025,
+    "male_willingness": 51.5,
+    "female_willingness": 39.9,
+    "overall_willingness": 45.7,
+    "marriage_rate_ref": 4.87
+  },
+  {
+    "province": "海南",
+    "year": 2025,
+    "male_willingness": 51.4,
+    "female_willingness": 39.4,
+    "overall_willingness": 45.4,
+    "marriage_rate_ref": 4.83
+  },
+  {
+    "province": "浙江",
+    "year": 2025,
+    "male_willingness": 51.2,
+    "female_willingness": 39.1,
+    "overall_willingness": 45.1,
+    "marriage_rate_ref": 4.68
+  },
+  {
+    "province": "吉林",
+    "year": 2025,
+    "male_willingness": 50.2,
+    "female_willingness": 39.3,
+    "overall_willingness": 44.8,
+    "marriage_rate_ref": 4.82
+  },
+  {
+    "province": "福建",
+    "year": 2025,
+    "male_willingness": 51.0,
+    "female_willingness": 37.4,
+    "overall_willingness": 44.2,
+    "marriage_rate_ref": 4.9
+  },
+  {
+    "province": "山西",
+    "year": 2025,
+    "male_willingness": 50.3,
+    "female_willingness": 37.3,
+    "overall_willingness": 43.8,
+    "marriage_rate_ref": 4.55
+  },
+  {
+    "province": "天津",
+    "year": 2025,
+    "male_willingness": 47.7,
+    "female_willingness": 37.3,
+    "overall_willingness": 42.5,
+    "marriage_rate_ref": 4.46
+  },
+  {
+    "province": "黑龙江",
+    "year": 2025,
+    "male_willingness": 49.7,
+    "female_willingness": 35.1,
+    "overall_willingness": 42.4,
+    "marriage_rate_ref": 4.61
+  },
+  {
+    "province": "辽宁",
+    "year": 2025,
+    "male_willingness": 49.7,
+    "female_willingness": 34.6,
+    "overall_willingness": 42.1,
+    "marriage_rate_ref": 4.56
+  },
+  {
+    "province": "北京",
+    "year": 2025,
+    "male_willingness": 46.7,
+    "female_willingness": 35.8,
+    "overall_willingness": 41.2,
+    "marriage_rate_ref": 4.39
+  },
+  {
+    "province": "上海",
+    "year": 2025,
+    "male_willingness": 45.8,
+    "female_willingness": 35.5,
+    "overall_willingness": 40.6,
+    "marriage_rate_ref": 4.23
+  }
+]
